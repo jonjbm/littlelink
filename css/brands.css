@@ -54,6 +54,14 @@
 .button-koffan {
 	--button-text:#ffffff;
 	--button-background:#df6887;
+	--button-border:1px solid #fbadb2;
+}
+
+/* Bluemap */
+.button-bluemap {
+	--button-text:#0074eb;
+	--button-background:#002e5f;
+	--button-border:1px solid #0074eb;
 }
 
 /* Amazon */

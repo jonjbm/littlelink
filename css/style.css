@@ -336,3 +336,5 @@ ul li {
     margin: var(--spacing-m) 0;         /* was 3rem */
   }
 }
+
+.button-stack .button:last-child { margin-bottom: 0; }

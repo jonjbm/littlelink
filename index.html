@@ -59,20 +59,6 @@
 
   </head>
 
-<script>
-window.addEventListener('load', () => {
-    console.table({
-        screenHeight: screen.height,
-        viewportHeight: window.innerHeight,
-        documentHeight: document.documentElement.scrollHeight,
-        bodyHeight: document.body.scrollHeight,
-        containerHeight: document.querySelector('.container').getBoundingClientRect().height,
-        viewportWidth: window.innerWidth
-    });
-});
-</script>
-
-  
 <body>
 
     <div class="container">
@@ -121,6 +107,36 @@ window.addEventListener('load', () => {
     </div>
   </div>
 
+<script>
+window.addEventListener('load', () => {
+    const results = {
+        screenHeight: screen.height,
+        viewportHeight: window.innerHeight,
+        documentHeight: document.documentElement.scrollHeight,
+        bodyHeight: document.body.scrollHeight,
+        containerHeight: document.querySelector('.container').getBoundingClientRect().height,
+        viewportWidth: window.innerWidth
+    };
+
+    const output = document.createElement('pre');
+    output.style.cssText = `
+        position:fixed;
+        top:10px;
+        left:10px;
+        z-index:999999;
+        background:white;
+        color:black;
+        padding:12px;
+        font-size:13px;
+        text-align:left;
+        border:2px solid red;
+    `;
+
+    output.textContent = JSON.stringify(results, null, 2);
+    document.body.appendChild(output);
+});
+</script>
+  
 </body>
 
 </html>

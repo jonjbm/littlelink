@@ -36,6 +36,12 @@
 	--button-border:1px solid #ffffff;
 }
 
+/* audiobookshelf */
+.button-audiobookshelf {
+	--button-text:#cd9d49;
+	--button-background:#402f1b;
+}
+
 /* Amazon */
 .button-amazon {
 	--button-text:#000000;

@@ -50,6 +50,12 @@
 	--button-border:1px solid #accbfa;
 }
 
+/* Koffan */
+.button-koffan {
+	--button-text:#ffffff;
+	--button-background:#df6887;
+}
+
 /* Amazon */
 .button-amazon {
 	--button-text:#000000;

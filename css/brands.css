@@ -46,6 +46,7 @@
 .button-immich {
 	--button-text:#accbfa;
 	--button-background:#000000;
+	--button-border:1px solid #accbfa;
 }
 
 /* Amazon */

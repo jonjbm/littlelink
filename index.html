@@ -59,6 +59,20 @@
 
   </head>
 
+<script>
+window.addEventListener('load', () => {
+    console.table({
+        screenHeight: screen.height,
+        viewportHeight: window.innerHeight,
+        documentHeight: document.documentElement.scrollHeight,
+        bodyHeight: document.body.scrollHeight,
+        containerHeight: document.querySelector('.container').getBoundingClientRect().height,
+        viewportWidth: window.innerWidth
+    });
+});
+</script>
+
+  
 <body>
 
     <div class="container">

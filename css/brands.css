@@ -40,6 +40,7 @@
 .button-audiobookshelf {
 	--button-text:#FFFFFF;
 	--button-background:#402f1b;
+	--button-border:1px solid #c89e54;
 }
 
 /* immich */

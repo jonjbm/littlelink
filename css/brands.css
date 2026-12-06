@@ -42,6 +42,12 @@
 	--button-background:#402f1b;
 }
 
+/* immich */
+.button-immich {
+	--button-text:#accbfa;
+	--button-background:#000000;
+}
+
 /* Amazon */
 .button-amazon {
 	--button-text:#000000;

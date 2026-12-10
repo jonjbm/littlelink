@@ -1,0 +1,20 @@
+name: Update Media Mail rates
+on:
+  schedule:
+    - cron: "17 13 * * *"   # daily, 6:17 am Arizona time
+  workflow_dispatch:        # adds a "Run workflow" button
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 update-rates.py
+      - name: Commit if the rates changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update Media Mail rates"
+          git push

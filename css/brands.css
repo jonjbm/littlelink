@@ -38,8 +38,8 @@
 
 /* Plex */
 .button-plex {
-	--button-text:#000000;
-	--button-background:#282a2d;
+	--button-text:#FFFFFF;
+	--button-background:#000000;
 	--button-border:1px solid #e5a00d;
 }
 

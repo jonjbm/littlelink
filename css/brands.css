@@ -36,6 +36,13 @@
 	--button-border:1px solid #ffffff;
 }
 
+/* Plex */
+.button-plex {
+	--button-text:#FFFFFF;
+	--button-background:#282a2d;
+	--button-border:1px solid #e5a00d;
+}
+
 /* audiobookshelf */
 .button-audiobookshelf {
 	--button-text:#FFFFFF;
